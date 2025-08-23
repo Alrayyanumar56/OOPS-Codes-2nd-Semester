@@ -1,0 +1,33 @@
+package Practice_Chat_Frame;
+import java.awt.Color;
+
+import javax.swing.*;
+
+
+public class Main {
+
+	public static void main(String[] args) {
+		JFrame frame=new JFrame("Chat Frame");
+		frame.setBounds(600,600,600,600);
+		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		frame.setLocationRelativeTo(null);
+		frame.getContentPane().setBackground(Color.lightGray);
+		
+		JMenuBar menu=new JMenuBar();
+		JMenu file=new JMenu("File");
+		menu.add(file);
+		menu.setVisible(true);
+		menu.setBounds(0,0,40,5);
+		JMenuItem open=new JMenuItem("OPEN AS");
+		file.add(open);
+		frame.add(menu);
+
+		
+		
+		
+		
+		frame.setVisible(true);
+
+	}
+
+}

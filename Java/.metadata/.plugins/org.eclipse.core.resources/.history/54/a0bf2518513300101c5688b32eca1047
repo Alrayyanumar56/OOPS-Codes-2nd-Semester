@@ -1,0 +1,19 @@
+package Practice_Chat_Frame;
+import java.awt.Color;
+
+import javax.swing.*;
+
+
+public class Main {
+
+	public static void main(String[] args) {
+		JFrame frame=new JFrame("Chat");
+		frame.setBounds(600,600,600,600);
+		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		frame.setVisible(true);
+		frame.setLocationRelativeTo(null);
+		frame.getContentPane().setBackground(Color.lightGray);
+
+	}
+
+}

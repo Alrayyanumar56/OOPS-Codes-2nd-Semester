@@ -1,0 +1,12 @@
+package PayrollSystem;
+
+public class Employee {
+int EmployeeID;
+String Name;
+double Salary;
+
+void calculateSalary()
+{
+	Salary=50000;
+}
+}

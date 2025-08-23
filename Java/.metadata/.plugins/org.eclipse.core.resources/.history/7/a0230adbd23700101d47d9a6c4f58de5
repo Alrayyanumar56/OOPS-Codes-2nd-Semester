@@ -1,0 +1,7 @@
+
+public class Silk_Bank extends SBP {
+Silk_Bank(bal)
+{
+	this.balance;
+}
+}

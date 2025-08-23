@@ -1,0 +1,30 @@
+package PayrollSystem;
+import java.util.Scanner;
+
+public class Employee {
+
+	Scanner sc = new Scanner(System.in); // Scanner Obj
+
+	int EmployeeID;
+	String Name;
+	double Salary;
+
+	Employee()
+	{
+	System.out.println("Enter Your Employee ID:\n");
+	EmployeeID = sc.nextInt(); // Taking input as int
+	System.out.println("Enter Your Employee Name:\n");
+	Name = sc.nextLine(); // Taking input as string
+	}
+
+
+void calculateSalary()
+{
+    Salary=50000;//Basic Salary is 50000  changes on Basis of Position of Employee
+}
+
+void Display()
+{
+	System.out.println("\nEmployee ID: "+ EmployeeID + "\nEmployee Name:" + Name );
+}
+}

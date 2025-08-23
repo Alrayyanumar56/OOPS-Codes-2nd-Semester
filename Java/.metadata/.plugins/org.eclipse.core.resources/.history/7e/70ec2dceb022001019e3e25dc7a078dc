@@ -1,0 +1,11 @@
+package PayrollSystem;
+
+public class Part_time_Employees extends Fulltime_Employees {
+	double No_of_Working_Hours;
+	
+	void calculateSalary()
+	{
+		System.out.println("Enter Your Working Hours");
+		Salary=;
+	}
+}

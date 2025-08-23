@@ -1,0 +1,18 @@
+package PayrollSystem;
+
+public class Employee {
+int EmployeeID;
+String Name;
+double Salary;
+
+
+void calculateSalary()
+{
+	Salary=50000;//Basic Salary is 50000
+}
+
+void Display()
+{
+	System.out.println("Employee ID: "+ EmployeeID + "\nEmployee Name:" + Name );
+}
+}

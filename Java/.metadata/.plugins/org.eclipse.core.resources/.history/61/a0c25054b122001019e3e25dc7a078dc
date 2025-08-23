@@ -1,0 +1,10 @@
+package PayrollSystem;
+
+public class Fulltime_Employees extends Employee {
+double No_Working_Months;
+
+void calculateSalary()
+{
+	Salary=20000*No_Working_Months;
+}
+}

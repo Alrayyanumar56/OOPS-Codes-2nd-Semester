@@ -1,0 +1,15 @@
+package PayrollSystem;
+
+import java.util.Scanner;
+
+public class Fulltime_Employees extends Employee {
+double No_Working_Months;
+
+void calculateSalary()
+{
+	 Scanner sc = new Scanner(System.in); // Scanner Obj
+       System.out.println("Enter Your No Working Months:\n ");
+       No_Working_Months = sc.nextDouble(); // Taking input as double 
+       Salary = Salary * No_Working_Months; // Salary Based on No of working Months
+}
+}

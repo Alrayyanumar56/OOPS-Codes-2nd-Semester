@@ -1,0 +1,14 @@
+public class Allied_Bank extends SBP {
+
+	Allied_Bank(double bal) {
+		bal=super.balance;
+	}
+	double GetInterestRate(double rate)
+	{
+		return super.GetInterestRate(rate);
+	}
+	double GetWithdrawalLimit(int limit)
+	{
+		return super.GetWithdrawalLimit(limit);
+	}
+	}

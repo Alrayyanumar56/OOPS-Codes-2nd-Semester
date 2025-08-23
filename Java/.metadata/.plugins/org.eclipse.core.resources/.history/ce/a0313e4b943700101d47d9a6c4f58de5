@@ -1,0 +1,17 @@
+import java.util.Scanner;
+
+public class Customer {
+String name;
+String address;
+long phone;
+Customer(){
+	System.out.println("Enter Name,Address & Phone of the Customer: ");
+	Scanner scan=new Scanner(System.in);
+	name=scan.nextLine();
+	address=scan.nextLine();
+	phone=scan.nextLong();
+}
+void display_cust() {
+	System.out.println("Name: "+name+"\nAddress: "+address+"\nPhone: "+phone);
+}
+}

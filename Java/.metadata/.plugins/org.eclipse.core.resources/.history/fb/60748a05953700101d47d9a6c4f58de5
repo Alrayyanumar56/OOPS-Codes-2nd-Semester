@@ -1,0 +1,12 @@
+
+public class Main {
+
+	public static void main(String[] args) {
+		SBP S1=new SBP();
+		Allied_Bank A1=new Allied_Bank(50000);
+		A1.GetInterestRate(0.8);
+		A1.GetWithdrawalLimit(0);
+		S1.displaySBP();
+	}
+
+}
