@@ -1,0 +1,2 @@
+module Fantasy_Game {
+}
